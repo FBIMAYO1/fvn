@@ -1,0 +1,31 @@
+# Build artifacts and releases
+demo1/releases/
+demo1/android.keystore
+demo1/log.txt
+demo1/errors.txt
+demo1/files.txt
+demo1/image_cache.txt
+demo1/save_dump.txt
+demo1/traceback.txt
+demo1/dialogue.tab
+demo1/dialogue.txt
+demo1/strings.json
+
+# Ren'Py compiled scripts
+*.rpyc
+*.rpymc
+
+# Ren'Py auto-generated
+*.bak
+*.new
+*.old
+
+# Ren'Py saves and cache
+demo1/game/saves/
+demo1/game/cache/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python

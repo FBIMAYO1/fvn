@@ -1,0 +1,23 @@
+{
+    "expansion": false,
+    "google_play_key": null,
+    "google_play_salt": null,
+    "heap_size": null,
+    "icon_name": "SunsetHorizon",
+    "include_pil": false,
+    "include_sqlite": false,
+    "layout": null,
+    "name": "\u843d\u65e5\u5730\u5e73\u7ebf",
+    "numeric_version": 1,
+    "orientation": "sensorLandscape",
+    "package": "com.sunset.horizon",
+    "permissions": [
+        "VIBRATE"
+    ],
+    "source": false,
+    "store": "none",
+    "update_always": true,
+    "update_icons": true,
+    "update_keystores": true,
+    "version": "1.0"
+}
